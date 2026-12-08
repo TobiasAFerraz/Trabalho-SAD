@@ -8,7 +8,7 @@ usando características do trabalhador, da ocupação, do setor e do município.
 
 ## Vídeo da apresentação
 
-Link: _(colar aqui o link do YouTube/Drive)_
+Link: <https://drive.google.com/file/d/12XaVTdJZdo_ykFcn1FYoqvmGeJkwYFp5/view?usp=sharing>
 
 ## Conteúdo
 

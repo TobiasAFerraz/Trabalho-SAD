@@ -1,0 +1,8 @@
+Projeto Prático II – CSI605 – Grupo 6 (Novo CAGED)
+Kaiky Linhares Emilio (24.1.8154) e Tobias Agnaldo Ferraz (21.1.8016)
+
+Vídeo da apresentação:
+https://drive.google.com/file/d/12XaVTdJZdo_ykFcn1FYoqvmGeJkwYFp5/view?usp=sharing
+
+Repositório com código, base e notebook:
+https://github.com/TobiasAFerraz/Trabalho-SAD
